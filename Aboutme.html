@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Spanish Proficiency</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7fafc;
+        }
+        .card {
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 0 1px 3px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen p-4">
+
+    <!-- Main Container -->
+    <div class="max-w-4xl mx-auto bg-white rounded-xl shadow-2xl overflow-hidden md:p-10 p-6">
+        
+        <!-- Header -->
+        <header class="text-center mb-10">
+            <h1 class="text-4xl font-bold text-gray-800 mb-2">My Portfolio</h1>
+            <p class="text-lg text-gray-600">Native Spanish Speaker | Translator & Tutor</p>
+            <p class="text-md text-gray-500 mt-2">Proficient in Portuguese and English</p>
+        </header>
+
+        <!-- About Me Section -->
+        <section class="mb-10 p-6 bg-gray-50 rounded-lg">
+            <h2 class="text-2xl font-bold text-gray-700 mb-4">About Me</h2>
+            <p class="text-gray-600 leading-relaxed">
+                Hello! As a native Spanish speaker with fluency in both Portuguese and English, I offer accurate and authentic translation services, capturing the cultural and contextual nuances of each language.
+            </p>
+            <p class="text-gray-600 leading-relaxed mt-4">
+                In my role as Vice-President of the student council, I have developed strong leadership, organizational, and communication skills. I am always looking for new challenges and love to help others achieve their language learning goals.
+            </p>
+        </section>
+
+        <!-- Services Section -->
+        <section class="mb-10">
+            <h2 class="text-2xl font-bold text-gray-700 mb-4 text-center">My Services</h2>
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Translation Card -->
+                <div class="card bg-white p-6 rounded-lg border border-gray-200">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Professional Translation</h3>
+                    <p class="text-gray-600">High-quality translations from Portuguese and English into Spanish. Specialized in academic, corporate, and general communication texts.</p>
+                </div>
+                <!-- Tutoring Card -->
+                <div class="card bg-white p-6 rounded-lg border border-gray-200">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Language Tutoring</h3>
+                    <p class="text-gray-600">Personalized conversation lessons for all levels. I help you practice, improve pronunciation, and build confidence in Spanish.</p>
+                </div>
+                <!-- Proofreading Card -->
+                <div class="card bg-white p-6 rounded-lg border border-gray-200">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Proofreading & Editing</h3>
+                    <p class="text-gray-600">Detailed revision of Spanish documents to ensure perfect grammar, spelling, and flow.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section (Translation Sample) -->
+        <section class="p-6 bg-gray-50 rounded-lg">
+            <h2 class="text-2xl font-bold text-gray-700 mb-4">Portfolio (Sample)</h2>
+            <div class="bg-white p-6 rounded-lg border border-gray-200">
+                <h3 class="text-xl font-semibold text-gray-800 mb-4">Translation Sample: English & Portuguese to Spanish</h3>
+                
+                <div class="mb-6">
+                    <h4 class="font-bold text-gray-700 mb-2">Original English Text:</h4>
+                    <p class="text-gray-600 italic">"Our student council is planning a new volunteer project to help clean up the local park. This initiative aims to promote community engagement and environmental awareness among students. We believe this project will not only benefit our neighborhood but also teach valuable lessons about responsibility and teamwork."</p>
+                </div>
+
+                <div class="mb-6">
+                    <h4 class="font-bold text-gray-700 mb-2">Original Portuguese Text:</h4>
+                    <p class="text-gray-600 italic">"O nosso grêmio estudantil está planejando um novo projeto de voluntariado para ajudar a limpar o parque local. Esta iniciativa visa promover o engajamento comunitário e a conscientização ambiental entre os alunos. Acreditamos que este projeto não só beneficiará o nosso bairro, mas também ensinará lições valiosas sobre responsabilidade e trabalho em equipe."</p>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-gray-700 mb-2">Final Spanish Translation (Native):</h4>
+                    <p class="text-gray-600 italic">"Nuestro consejo estudiantil está planeando un nuevo proyecto de voluntariado para ayudar a limpiar el parque local. Esta iniciativa tiene como objetivo promover la participación comunitaria y la conciencia ambiental entre los estudiantes. Creemos que este proyecto no solo beneficiará a nuestro vecindario, sino que también enseñará valiosas lecciones sobre responsabilidad y trabajo en equipo."</p>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+</body>
+</html>
